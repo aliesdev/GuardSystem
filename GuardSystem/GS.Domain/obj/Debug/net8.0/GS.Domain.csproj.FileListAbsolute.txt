@@ -1,0 +1,11 @@
+F:\CsharpPro\Guard_System\GuardSystem\GS.Domain\bin\Debug\net8.0\GS.Domain.deps.json
+F:\CsharpPro\Guard_System\GuardSystem\GS.Domain\bin\Debug\net8.0\GS.Domain.dll
+F:\CsharpPro\Guard_System\GuardSystem\GS.Domain\bin\Debug\net8.0\GS.Domain.pdb
+F:\CsharpPro\Guard_System\GuardSystem\GS.Domain\obj\Debug\net8.0\GS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\CsharpPro\Guard_System\GuardSystem\GS.Domain\obj\Debug\net8.0\GS.Domain.AssemblyInfoInputs.cache
+F:\CsharpPro\Guard_System\GuardSystem\GS.Domain\obj\Debug\net8.0\GS.Domain.AssemblyInfo.cs
+F:\CsharpPro\Guard_System\GuardSystem\GS.Domain\obj\Debug\net8.0\GS.Domain.csproj.CoreCompileInputs.cache
+F:\CsharpPro\Guard_System\GuardSystem\GS.Domain\obj\Debug\net8.0\GS.Domain.dll
+F:\CsharpPro\Guard_System\GuardSystem\GS.Domain\obj\Debug\net8.0\refint\GS.Domain.dll
+F:\CsharpPro\Guard_System\GuardSystem\GS.Domain\obj\Debug\net8.0\GS.Domain.pdb
+F:\CsharpPro\Guard_System\GuardSystem\GS.Domain\obj\Debug\net8.0\ref\GS.Domain.dll

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\GS.Presentation.Api.props" />
+</Project>

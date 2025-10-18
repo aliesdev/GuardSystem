@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\CsharpPro\\Guard_System\\GuardSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{63459290-D25A-458D-89D0-8CA4D03DB98C}|GS.Domain\\GS.Domain.csproj|f:\\csharppro\\guard_system\\guardsystem\\gs.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63459290-D25A-458D-89D0-8CA4D03DB98C}|GS.Domain\\GS.Domain.csproj|solutionrelative:gs.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63459290-D25A-458D-89D0-8CA4D03DB98C}|GS.Domain\\GS.Domain.csproj|f:\\csharppro\\guard_system\\guardsystem\\gs.domain\\entities\\mailterm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63459290-D25A-458D-89D0-8CA4D03DB98C}|GS.Domain\\GS.Domain.csproj|solutionrelative:gs.domain\\entities\\mailterm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63459290-D25A-458D-89D0-8CA4D03DB98C}|GS.Domain\\GS.Domain.csproj|f:\\csharppro\\guard_system\\guardsystem\\gs.domain\\entities\\package.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63459290-D25A-458D-89D0-8CA4D03DB98C}|GS.Domain\\GS.Domain.csproj|solutionrelative:gs.domain\\entities\\package.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63459290-D25A-458D-89D0-8CA4D03DB98C}|GS.Domain\\GS.Domain.csproj|f:\\csharppro\\guard_system\\guardsystem\\gs.domain\\entities\\visit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63459290-D25A-458D-89D0-8CA4D03DB98C}|GS.Domain\\GS.Domain.csproj|solutionrelative:gs.domain\\entities\\visit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63459290-D25A-458D-89D0-8CA4D03DB98C}|GS.Domain\\GS.Domain.csproj|f:\\csharppro\\guard_system\\guardsystem\\gs.domain\\entities\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63459290-D25A-458D-89D0-8CA4D03DB98C}|GS.Domain\\GS.Domain.csproj|solutionrelative:gs.domain\\entities\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 421,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MailTerm.cs",
+              "DocumentMoniker": "F:\\CsharpPro\\Guard_System\\GuardSystem\\GS.Domain\\Entities\\MailTerm.cs",
+              "RelativeDocumentMoniker": "GS.Domain\\Entities\\MailTerm.cs",
+              "ToolTip": "F:\\CsharpPro\\Guard_System\\GuardSystem\\GS.Domain\\Entities\\MailTerm.cs*",
+              "RelativeToolTip": "GS.Domain\\Entities\\MailTerm.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T08:30:42.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Package.cs",
+              "DocumentMoniker": "F:\\CsharpPro\\Guard_System\\GuardSystem\\GS.Domain\\Entities\\Package.cs",
+              "RelativeDocumentMoniker": "GS.Domain\\Entities\\Package.cs",
+              "ToolTip": "F:\\CsharpPro\\Guard_System\\GuardSystem\\GS.Domain\\Entities\\Package.cs*",
+              "RelativeToolTip": "GS.Domain\\Entities\\Package.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T08:30:03.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Visit.cs",
+              "DocumentMoniker": "F:\\CsharpPro\\Guard_System\\GuardSystem\\GS.Domain\\Entities\\Visit.cs",
+              "RelativeDocumentMoniker": "GS.Domain\\Entities\\Visit.cs",
+              "ToolTip": "F:\\CsharpPro\\Guard_System\\GuardSystem\\GS.Domain\\Entities\\Visit.cs*",
+              "RelativeToolTip": "GS.Domain\\Entities\\Visit.cs*",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAswBQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T08:29:16.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Guest.cs",
+              "DocumentMoniker": "F:\\CsharpPro\\Guard_System\\GuardSystem\\GS.Domain\\Entities\\Guest.cs",
+              "RelativeDocumentMoniker": "GS.Domain\\Entities\\Guest.cs",
+              "ToolTip": "F:\\CsharpPro\\Guard_System\\GuardSystem\\GS.Domain\\Entities\\Guest.cs*",
+              "RelativeToolTip": "GS.Domain\\Entities\\Guest.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T08:28:27.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "F:\\CsharpPro\\Guard_System\\GuardSystem\\GS.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "GS.Domain\\Entities\\User.cs",
+              "ToolTip": "F:\\CsharpPro\\Guard_System\\GuardSystem\\GS.Domain\\Entities\\User.cs*",
+              "RelativeToolTip": "GS.Domain\\Entities\\User.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T08:26:43.541Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
